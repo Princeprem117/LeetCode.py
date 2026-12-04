@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Princeprem117/LeetCode.py/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Princeprem117/LeetCode.py/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0090-subsets-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Princeprem117/LeetCode.py/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Princeprem117/LeetCode.py/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Princeprem117/LeetCode.py/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0219-contains-duplicate-ii) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Princeprem117/LeetCode.py/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Princeprem117/LeetCode.py/tree/master/0392-is-subsequence) |
 ## Backtracking
 |  |
