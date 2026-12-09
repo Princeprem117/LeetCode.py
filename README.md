@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/Princeprem117/LeetCode.py/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Princeprem117/LeetCode.py/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Princeprem117/LeetCode.py/tree/master/0202-happy-number) |
+| [0205-isomorphic-strings](https://github.com/Princeprem117/LeetCode.py/tree/master/0205-isomorphic-strings) |
 | [0219-contains-duplicate-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Princeprem117/LeetCode.py/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Princeprem117/LeetCode.py/tree/master/0268-missing-number) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Princeprem117/LeetCode.py/tree/master/0013-roman-to-integer) |
 | [0168-excel-sheet-column-title](https://github.com/Princeprem117/LeetCode.py/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Princeprem117/LeetCode.py/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/Princeprem117/LeetCode.py/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/Princeprem117/LeetCode.py/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Princeprem117/LeetCode.py/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Princeprem117/LeetCode.py/tree/master/0345-reverse-vowels-of-a-string) |
