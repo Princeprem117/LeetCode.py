@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/Princeprem117/LeetCode.py/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/Princeprem117/LeetCode.py/tree/master/0643-maximum-average-subarray-i) |
+| [0645-set-mismatch](https://github.com/Princeprem117/LeetCode.py/tree/master/0645-set-mismatch) |
 | [0908-smallest-range-i](https://github.com/Princeprem117/LeetCode.py/tree/master/0908-smallest-range-i) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Princeprem117/LeetCode.py/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1652-defuse-the-bomb](https://github.com/Princeprem117/LeetCode.py/tree/master/1652-defuse-the-bomb) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Princeprem117/LeetCode.py/tree/master/0389-find-the-difference) |
 | [0594-longest-harmonious-subsequence](https://github.com/Princeprem117/LeetCode.py/tree/master/0594-longest-harmonious-subsequence) |
+| [0645-set-mismatch](https://github.com/Princeprem117/LeetCode.py/tree/master/0645-set-mismatch) |
 | [1763-longest-nice-substring](https://github.com/Princeprem117/LeetCode.py/tree/master/1763-longest-nice-substring) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Princeprem117/LeetCode.py/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Math
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Princeprem117/LeetCode.py/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/Princeprem117/LeetCode.py/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/Princeprem117/LeetCode.py/tree/master/0389-find-the-difference) |
+| [0645-set-mismatch](https://github.com/Princeprem117/LeetCode.py/tree/master/0645-set-mismatch) |
 | [1486-xor-operation-in-an-array](https://github.com/Princeprem117/LeetCode.py/tree/master/1486-xor-operation-in-an-array) |
 | [1763-longest-nice-substring](https://github.com/Princeprem117/LeetCode.py/tree/master/1763-longest-nice-substring) |
 ## Two Pointers
@@ -149,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Princeprem117/LeetCode.py/tree/master/0389-find-the-difference) |
 | [0594-longest-harmonious-subsequence](https://github.com/Princeprem117/LeetCode.py/tree/master/0594-longest-harmonious-subsequence) |
+| [0645-set-mismatch](https://github.com/Princeprem117/LeetCode.py/tree/master/0645-set-mismatch) |
 ## Counting
 |  |
 | ------- |
