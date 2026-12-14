@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Princeprem117/LeetCode.py/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Princeprem117/LeetCode.py/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0455-assign-cookies](https://github.com/Princeprem117/LeetCode.py/tree/master/0455-assign-cookies) |
 | [0594-longest-harmonious-subsequence](https://github.com/Princeprem117/LeetCode.py/tree/master/0594-longest-harmonious-subsequence) |
 | [0643-maximum-average-subarray-i](https://github.com/Princeprem117/LeetCode.py/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/Princeprem117/LeetCode.py/tree/master/0645-set-mismatch) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Princeprem117/LeetCode.py/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0392-is-subsequence](https://github.com/Princeprem117/LeetCode.py/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/Princeprem117/LeetCode.py/tree/master/0455-assign-cookies) |
 | [0541-reverse-string-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0541-reverse-string-ii) |
 | [3794-reverse-string-prefix](https://github.com/Princeprem117/LeetCode.py/tree/master/3794-reverse-string-prefix) |
 ## Number Theory
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Princeprem117/LeetCode.py/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Princeprem117/LeetCode.py/tree/master/0389-find-the-difference) |
+| [0455-assign-cookies](https://github.com/Princeprem117/LeetCode.py/tree/master/0455-assign-cookies) |
 | [0594-longest-harmonious-subsequence](https://github.com/Princeprem117/LeetCode.py/tree/master/0594-longest-harmonious-subsequence) |
 | [0645-set-mismatch](https://github.com/Princeprem117/LeetCode.py/tree/master/0645-set-mismatch) |
 ## Counting
@@ -200,4 +203,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Princeprem117/LeetCode.py/tree/master/0084-largest-rectangle-in-histogram) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Princeprem117/LeetCode.py/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Princeprem117/LeetCode.py/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
