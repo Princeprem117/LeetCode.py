@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Princeprem117/LeetCode.py/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/Princeprem117/LeetCode.py/tree/master/0039-combination-sum) |
+| [0055-jump-game](https://github.com/Princeprem117/LeetCode.py/tree/master/0055-jump-game) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Princeprem117/LeetCode.py/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Princeprem117/LeetCode.py/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Princeprem117/LeetCode.py/tree/master/0090-subsets-ii) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Princeprem117/LeetCode.py/tree/master/0055-jump-game) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Princeprem117/LeetCode.py/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Princeprem117/LeetCode.py/tree/master/0392-is-subsequence) |
 ## Backtracking
@@ -206,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Princeprem117/LeetCode.py/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/Princeprem117/LeetCode.py/tree/master/0455-assign-cookies) |
 ## Quicksort
 |  |
